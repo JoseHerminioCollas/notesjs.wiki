@@ -1,3 +1,7 @@
-Welcome to the notesjs wiki!
+#Welcome to the notesjs wiki!
 
-https://leanpub.com/understandinges6/read
+##Relevant Links:
+
+ *https://leanpub.com/understandinges6/read
+
+ *https://github.com/lukehoban/es6features
