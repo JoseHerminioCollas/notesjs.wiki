@@ -2,7 +2,7 @@
 
 ##Relevant Links:
 
-*http://www.2ality.com/2014/12/es6-symbols.html
+* http://www.2ality.com/2014/12/es6-symbols.html
 
   https://leanpub.com/understandinges6/read
 
