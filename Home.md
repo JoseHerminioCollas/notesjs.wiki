@@ -16,6 +16,6 @@
 
 // todo
 
-Gulp
-Test
-Style
+* Gulp
+* Test
+* Style
