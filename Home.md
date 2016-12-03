@@ -13,3 +13,9 @@
 * http://blog.keithcirkel.co.uk/metaprogramming-in-es6-symbols/
 
 * https://github.com/lukehoban/es6features
+
+// todo
+
+Gulp
+Test
+Style
