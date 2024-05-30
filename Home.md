@@ -1,5 +1,7 @@
 #Welcome to the notesjs wiki!
 
+git merge --ff-only --no-commit Name_of_branch
+
 ##Relevant Links:
 
 * http://www.2ality.com/2014/12/es6-symbols.html
